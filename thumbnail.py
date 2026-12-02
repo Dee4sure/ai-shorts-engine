@@ -55,14 +55,19 @@ def make_thumbnail(video: Path, workdir: Path, cfg: dict, title: str, out: Path)
             f"These are frames from a short animal video titled: {title!r}.\n"
             "Pick the ONE frame that makes the best thumbnail: the animal's face "
             "clearly visible and expressive (mid-reaction, mid-howl, a funny look), "
-            "a person's reaction if there is one, sharp, not blurred by motion.\n"
+            "a person's reaction if there is one, sharp, not blurred by motion. "
+            "Prefer a frame with no subtitles or text already on it.\n"
+            "Some source videos have their own captions burned in. Never copy "
+            "words that appear in the frames: the hook must be your own line.\n"
             "Then write a thumbnail hook of 2 to 4 words, never more than 4 "
             "(big text has to read at a glance on a phone), that creates curiosity "
             "without repeating the title, e.g. 'HE SAID NO', 'WAIT FOR IT', "
             "'SHE KNEW'. Give the single word in it to highlight in gold."
         )})
 
-        model = cfg.get("thumbnail_model") or cfg.get("emoji_model", "claude-haiku-4-5")
+        # Not Haiku: on clips with burned-in subtitles it kept copying their
+        # words as the hook despite being told not to. Sonnet follows it.
+        model = cfg.get("thumbnail_model") or cfg.get("scout_model", "claude-sonnet-5")
         client = anthropic.Anthropic(api_key=cfg["anthropic_api_key"])
         response = client.messages.create(
             model=model,

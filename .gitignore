@@ -29,6 +29,8 @@ logs/
 *.flac
 *.jpg
 *.png
+!docs/*.gif
+!docs/*.jpg
 music/*
 !music/README.md
 fonts/*

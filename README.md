@@ -11,6 +11,23 @@ was built for, and runs, a live animal-Shorts channel.
 **Stack:** Python · Claude (vision + structured outputs) · OpenAI TTS · Whisper
 (Groq) · Demucs · ffmpeg · Pillow · yt-dlp · YouTube Data API · Windows Task Scheduler
 
+## Demo
+
+<table>
+<tr>
+<td><img src="docs/demo.gif" alt="Raw clip next to the finished Short: same footage, with word-timed captions and the AI voiceover's lines" width="468"></td>
+<td><img src="docs/demo-thumbnail.jpg" alt="Generated thumbnail: close-up of the husky with the hook NOT ME!" width="234"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>Raw clip → finished Short</b> (first 6 seconds, no sound in a GIF): the AI voiceover plays over the muted clip, captioned word by word</sub></td>
+<td align="center"><sub><b>Generated thumbnail</b>: best frame picked by Claude, hook written for it</sub></td>
+</tr>
+</table>
+
+Full Short: [youtube.com/shorts/O30UIu98F5Q](https://www.youtube.com/shorts/O30UIu98F5Q).
+Original footage by [Maya Husky](https://www.youtube.com/shorts/BRWBNBk7Z_s),
+shown here to demonstrate the pipeline.
+
 ---
 
 ## What one Short goes through
