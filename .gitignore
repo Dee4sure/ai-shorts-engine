@@ -1,0 +1,41 @@
+# --- Secrets: never commit ---------------------------------------------
+# API keys (Anthropic, OpenAI, Groq)
+config.json
+# Google OAuth client, and the cached YouTube login (it can upload to your channel)
+client_secret.json
+token.json
+token.*.json
+# Machine-specific overrides
+*.local.bat
+.env
+
+# --- Your channel's data ------------------------------------------------
+# The channels you clip from
+sources.json
+# Production log, engine state, run log
+data/
+logs/
+.daily.lock
+
+# --- Media: large, and often other people's footage ---------------------
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.jpg
+*.png
+music/*
+!music/README.md
+fonts/*
+!fonts/README.md
+
+# --- Python -------------------------------------------------------------
+__pycache__/
+*.pyc
+.venv/
+venv/

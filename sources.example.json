@@ -1,0 +1,29 @@
+{
+  "_note": "Copy to sources.json. Channels the daily engine clips from, in rotation order. min_score is the clip score (0-10) needed before a clip is built. Only list channels whose footage you have permission to use.",
+  "skip_title_words": [
+    "monetization",
+    "monetisation",
+    "suspended",
+    "subscribe",
+    "giveaway",
+    "announcement",
+    "update",
+    "q&a",
+    "merch",
+    "sponsor",
+    "help us",
+    "needs your help"
+  ],
+  "channels": [
+    {
+      "name": "Example Channel One",
+      "id": "UCxxxxxxxxxxxxxxxxxxxxxx",
+      "min_score": 7
+    },
+    {
+      "name": "Example Channel Two",
+      "id": "UCyyyyyyyyyyyyyyyyyyyyyy",
+      "min_score": 6
+    }
+  ]
+}

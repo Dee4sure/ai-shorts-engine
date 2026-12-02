@@ -1,0 +1,12 @@
+anthropic>=0.69.0
+openai>=1.60.0
+Pillow>=10.0.0
+
+# YouTube upload (upload.py / make_short.py). Skip these if you only ever build
+# locally and upload by hand.
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.2.0
+
+# Optional — music separation (large, pulls in torch). Install only if you want
+# the music-strip step to actually run rather than being skipped.
+# demucs>=4.0.1
